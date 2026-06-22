@@ -1,0 +1,9 @@
+# 忽略 build 目录
+build/
+/build/
+**/build/
+
+# 忽略其他常见目录
+node_modules/
+dist/
+*.log
